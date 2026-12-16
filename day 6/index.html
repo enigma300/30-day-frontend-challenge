@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORMS</title>
+  </head>
+  <body>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Student Details</legend>
+
+        <p>
+          <label for="name">Full Name: </label>
+          <input type="text" name="full_name" id="name" required />
+        </p>
+        <p>
+          <label for="email">Email: </label>
+          <input type="email" name="email" id="email" required />
+        </p>
+
+        <p>
+          <label for="password">Password: </label>
+          <input type="password" name="password" id="password" required />
+        </p>
+
+        <p>
+          <label for="DOB">Date of Birth: </label>
+          <input
+            type="date"
+            name="DOB"
+            id="DOB"
+            required
+            placeholder="dd/mm/yyyy"
+          />
+        </p>
+
+        <p>
+          <span>Gender: </span>
+          <input type="radio" name="gender" id="male" value="male" required />
+          <label for="male">Male</label>
+
+          <input
+            type="radio"
+            name="gender"
+            id="female"
+            value="female"
+            required
+          />
+          <label for="female">Female</label>
+        </p>
+
+        <p>
+          <label for="course">Pick a Course: </label>
+          <select name="course" id="course" required>
+            <option value="" selected>-- Choose an option --</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JAVASCRIPT">JAVASCRIPT</option>
+          </select>
+        </p>
+
+        <p>
+          <span>Interests: </span>
+          <label for="web-dev">Web Development</label>
+          <input
+            type="checkbox"
+            name="interests"
+            id="web-dev"
+            value="web-development"
+          />
+
+          <label for="design">UI/UX Design</label>
+          <input
+            type="checkbox"
+            name="interests"
+            id="design"
+            value="ui-ux-design"
+          />
+
+          <label for="data">Data Science</label>
+          <input
+            type="checkbox"
+            name="interests"
+            id="data"
+            value="data-science"
+          />
+        </p>
+        <p>
+          <label for="message" style="vertical-align: top">Message: </label>
+          <textarea
+            name="message"
+            id="message"
+            rows="5"
+            cols="40"
+            placeholder="Additional Message...."
+          ></textarea>
+        </p>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </fieldset>
+    </form>
+  </body>
+</html>
